@@ -1,0 +1,7 @@
+A = {1, 2}
+B = {3, 4}
+C = {5, 6}
+
+A.update(B)
+A.update(C)
+print(A)
